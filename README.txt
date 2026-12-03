@@ -1,0 +1,2 @@
+REAL LIFE – Freeroam v1
+Alle Dateien gemeinsam auf einem statischen HTTPS-Webhost bereitstellen (z.B. GitHub Pages). Dann URL in Safari öffnen, Teilen > Zum Home-Bildschirm. Kein Server für Nutzerdaten nötig. Daten bleiben im lokalen Browserspeicher; regelmäßig JSON-Backup exportieren. Fotos beanspruchen Speicher. Apple Health nicht integriert. Training: ein Gewicht pro Übungseintrag, Wiederholungen pro Satz, RIR letzter Satz. Ziele sind Empfehlungen. Ernährung manuell. Eigene Achievements manuell freischaltbar. Kein iOS-Gerätetest durchgeführt.
